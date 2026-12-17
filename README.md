@@ -2,7 +2,7 @@
 
 - **Author:** Dilara Mumcu
 - **Course:** Programming for Data Science (Term Project)
-- **Live Streamlit App:** `[ADD YOUR STREAMLIT APP LINK HERE AFTER DEPLOYMENT]`
+- **Live Streamlit App:** https://recipe-review-classifier.streamlit.app/
 
 ---
 
